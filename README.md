@@ -39,3 +39,10 @@ VACUUM CLEANER CAPABILITY
 
 I would like the robot to have vacuum cleaner capabilities such that as it moves it can suck dust particles and sand particles from pavements.
 The initial design features two suckers that deposits its contents in a different compartment different from that of large plastic materials and trash. 
+
+The vacuum module will have five main components:
+1. Suction nozzle – collects waste from the ground.
+2. Suction chamber – directs incoming air and waste.
+3. DC blower fan – creates suction.
+4. Dust filter – prevents debris from reaching the fan.
+5. Waste container – stores collected waste.

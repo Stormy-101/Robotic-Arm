@@ -33,3 +33,9 @@ First test
 Run it with the arm's links removed or with the servos unloaded, and watch the serial log. Check that moving the shoulder slider makes angle= follow target=. If the trim drifts to ±12° and sticks there, the pot direction or calibration is wrong.
 
 If you tell me which servo models and pot you ended up with, I can tune the pulse ranges and gains. I can also add a saved-poses feature stored on the ESP32 itself, or a smooth multi-pose playback sequence.
+
+
+VACUUM CLEANER CAPABILITY
+
+I would like the robot to have vacuum cleaner capabilities such that as it moves it can suck dust particles and sand particles from pavements.
+The initial design features two suckers that deposits its contents in a different compartment different from that of large plastic materials and trash. 
